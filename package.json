@@ -1,0 +1,23 @@
+{
+	"name": "opencode-cliproxyapi-websearch",
+	"version": "0.1.0",
+	"description": "Native CLIProxyAPI web search for OpenCode V2",
+	"type": "module",
+	"license": "MIT",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"files": ["src"],
+	"engines": { "node": ">=22.19.0" },
+	"scripts": {
+		"check": "tsc --noEmit && npm test",
+		"test": "node --experimental-strip-types --test"
+	},
+	"dependencies": {
+		"@opencode/plugin": "2.4.5"
+	},
+	"devDependencies": {
+		"@types/node": "22.19.19",
+		"typescript": "5.9.3"
+	}
+}
